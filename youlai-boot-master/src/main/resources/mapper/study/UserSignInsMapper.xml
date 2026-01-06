@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.youlai.boot.study.mapper.UserSignInsMapper">
+
+    <!-- 获取用户签到记录分页列表 -->
+    <select id="getUserSignInsPage" resultType="com.youlai.boot.study.model.vo.UserSignInsVO">
+        SELECT
+                id,
+                user_id,
+                sign_date,
+                continuous_days,
+                points_reward,
+                create_time
+        FROM
+            user_sign_ins
+        <where>
+        </where>
+    </select>
+
+</mapper>

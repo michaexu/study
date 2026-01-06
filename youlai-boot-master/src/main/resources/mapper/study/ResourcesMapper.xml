@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.youlai.boot.study.mapper.ResourcesMapper">
+
+    <!-- 获取资源分页列表 -->
+    <select id="getResourcesPage" resultType="com.youlai.boot.study.model.vo.ResourcesVO">
+        SELECT
+                id,
+                user_id,
+                title,
+                description,
+                grade,
+                subject,
+                version,
+                type,
+                file_url,
+                storage_type,
+                baidu_share_url,
+                baidu_extract_code,
+                preview_url,
+                file_name,
+                file_size,
+                file_type,
+                points_required,
+                download_count,
+                like_count,
+                favorite_count,
+                status,
+                is_featured,
+                create_time,
+                update_time
+        FROM
+            resources
+        <where>
+        </where>
+    </select>
+
+</mapper>

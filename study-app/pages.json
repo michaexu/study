@@ -1,0 +1,77 @@
+{
+	"easycom": {
+		"^u-(.*)": "@/uview-ui/components/u-$1/u-$1.vue"
+	},
+	"pages": [
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/home/HomeView",
+			"style": {
+				"navigationBarTitleText": "小灯塔",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/explore/ExploreView",
+			"style": {
+				"navigationBarTitleText": "发现",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/explore/DetailView",
+			"style": {
+				"navigationBarTitleText": "资源详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/wish/WishListView",
+			"style": {
+				"navigationBarTitleText": "愿望",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/upload/UploadView",
+			"style": {
+				"navigationBarTitleText": "分享",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/profile/ProfileView",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/profile/MyResourcesView",
+			"style": {
+				"navigationBarTitleText": "我的资源",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/profile/BindPhoneView",
+			"style": {
+				"navigationBarTitleText": "绑定手机号",
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "小灯塔",
+		"navigationBarBackgroundColor": "#07c160",
+		"backgroundColor": "#07c160"
+	},
+	"uniIdRouter": {}
+}

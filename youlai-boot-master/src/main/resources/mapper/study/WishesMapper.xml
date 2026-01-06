@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.youlai.boot.study.mapper.WishesMapper">
+
+    <!-- 获取愿望分页列表 -->
+    <select id="getWishesPage" resultType="com.youlai.boot.study.model.vo.WishesVO">
+        SELECT
+                id,
+                user_id,
+                title,
+                description,
+                grade,
+                subject,
+                likes,
+                target_likes,
+                comment_count,
+                status,
+                create_time,
+                update_time
+        FROM
+            wishes
+        <where>
+        </where>
+    </select>
+
+</mapper>

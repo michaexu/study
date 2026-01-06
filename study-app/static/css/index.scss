@@ -1,0 +1,60 @@
+.circle-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80rpx;
+    background: linear-gradient(270deg, #00BCDE 0%, #0058FF 100%);
+    border-radius: 60rpx 60rpx 60rpx 60rpx;
+    font-family: PingFangSC-Regular, PingFangSC-Regular;
+    font-weight: 400;
+    font-size: 32rpx;
+    color: #FFFFFF;
+    line-height: 44rpx;
+    text-stroke: 2px rgba(0, 0, 0, 0);
+    text-align: center;
+    font-style: normal;
+    text-transform: none;
+    -webkit-text-stroke: 2px rgba(0, 0, 0, 0);
+}
+
+.square-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 750rpx;
+    height: 100rpx;
+    background: linear-gradient(270deg, #0CBCA0 0%, #25A2A7 100%);
+    font-family: Source Han Sans, Source Han Sans;
+    font-weight: 500;
+    font-size: 32rpx;
+    color: #FFFFFF;
+}
+
+page{
+	// word-break: break-all;
+  --normal: #05B9AE;
+  --border: #E1E1E1;
+  --arrow: #999999;
+  --nothing: #AAAAAA;
+  --red: #F35F4B;
+  --blue: #2F5380;
+  --green: #08B266;
+  --yellow: #EB9003;
+  --black: #000000;
+  --darkGray: #666666;
+  --gray: #999999;
+  --ghostWhite: #F2F2F2;
+  --white: #ffffff;
+	--placeholder:#D7D7D7;
+	--bg1: rgba(5,185,174,0.3);
+	--bg2: rgba(5,185,174,0.5);
+	--price: #D91B00;
+}
+
+.g-btn3{color: #888;font-size: 26rpx;line-height:87rpx;width: 100%;height: 87rpx;text-align: center;background: unset;} 
+
+/* 无数据 */
+.nothing{padding: 60rpx 0;text-align: center;}
+.nothing image{display: block;width: 370rpx;height: 200rpx;margin: 0 auto;}
+.nothing text{display: block;margin-top: 30rpx;text-align: center;line-height: 34rpx;font-size: 30rpx;color: var(--nothing);}
+.nothing.hide{display: none;}
